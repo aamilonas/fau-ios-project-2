@@ -38,7 +38,8 @@ Additional / Custom Features
 
 Walkthrough (GIF)
 -----------------
-- `Project2-bereal.GIF` 
+
+<img src="Project2-bereal.GIF" width="400" alt="Project 2 Demo">
 
 Architecture Notes
 ------------------

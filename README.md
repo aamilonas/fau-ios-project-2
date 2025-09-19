@@ -38,7 +38,7 @@ Additional / Custom Features
 
 Walkthrough (GIF)
 -----------------
-- `lab2-amilonas2018.gif` (add to repo root or link here)
+- `project2-bereal.GIF` 
 
 Architecture Notes
 ------------------

@@ -38,7 +38,7 @@ Additional / Custom Features
 
 Walkthrough (GIF)
 -----------------
-- `project2-bereal.GIF` 
+- `Project2-bereal.GIF` 
 
 Architecture Notes
 ------------------
